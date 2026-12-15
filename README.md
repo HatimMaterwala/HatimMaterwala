@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Hatim Materwala 👋</h1>
-<h3 align="center">Cloud & Backend Developer · QA Automation Engineer · 2× AWS Certified</h3>
+<h3 align="center">AI & Cloud Backend Developer · Building LLM apps on AWS · 2× AWS Certified</h3>
 
 <p align="center">
   <a href="https://hatimmaterwala.com"><img src="https://img.shields.io/badge/Portfolio-hatimmaterwala.com-FF4D00?style=for-the-badge" alt="Portfolio" /></a>
@@ -8,16 +8,17 @@
 </p>
 
 <p align="center">
-  📍 Toronto, ON &nbsp;·&nbsp; 🎓 Seneca Polytechnic, graduating Apr 2027 &nbsp;·&nbsp; 🟢 <b>Open to full-time Software, Cloud & DevOps roles from May 2027</b>
+  📍 Toronto, ON &nbsp;·&nbsp; 🎓 Seneca Polytechnic, graduating Apr 2027 &nbsp;·&nbsp; 🟢 <b>Open to full-time AI Engineering, Software, Cloud & DevOps roles from May 2027</b>
 </p>
 
 ---
 
 ### ⚡ At a glance
 
+- 🤖 **Building AI systems on AWS**: an LLM gateway in front of Claude and AWS Bedrock, and a RAG assistant over real TTC transit data
 - 🧪 **QA Automation Engineer (Co-op) @ Ontario Public Service**: built a Java + Selenium framework from scratch (95% coverage) and cut regression testing from **2 weeks to 3 days**
 - 🛠️ **IT Service Desk Analyst (Co-op) @ TTC**: supported **18,000 employees**, 30+ tickets a day
-- ☁️ **AWS Solutions Architect – Associate** and **Cloud Practitioner**
+- ☁️ **AWS Solutions Architect – Associate** and **Cloud Practitioner**, plus **Google Cloud GenAI** and **Anthropic Claude Code** certs
 - 🚀 **Founding VP, AWS Student Builder Group @ Seneca** (100+ members)
 - 🎓 GPA **3.8**, President's Honour List
 
@@ -43,17 +44,23 @@
 
 ---
 
-### 🧠 Featured projects
+### 🤖 AI projects
 
 | Project | What it is | Stack |
 |---|---|---|
-| **[LLM Gateway](https://github.com/HatimMaterwala/llm-gateway)** 🚧 | One API in front of LLMs (Claude, AWS Bedrock) with caching, per-key rate limits and cost tracking | Java 21, Spring Boot, Docker, GitHub Actions, AWS |
+| **[LLM Gateway](https://github.com/HatimMaterwala/llm-gateway)** 🚧 | Production-style gateway in front of LLMs: one API for Claude and AWS Bedrock, model routing and fallback, response caching, per-key rate limits and token cost tracking | Java 21, Spring Boot, Claude API, AWS Bedrock, Docker, GitHub Actions |
+| **Transit Pulse AI** 🔜 | RAG chat assistant that answers questions about TTC delays from real open data; every model call goes through the LLM Gateway | Python, RAG, embeddings, AWS, Next.js |
+| **[Sleep Detector](https://github.com/HatimMaterwala/sleep_detector)** | Real-time computer vision: face → eye → open/closed state, with frame thresholds to cut false alarms | Python, OpenCV |
+
+### 🧠 Backend & cloud projects
+
+| Project | What it is | Stack |
+|---|---|---|
 | **SecureBank** | Digital banking backend: JWT auth, roles, ACID-safe transfers with `@Transactional` | Java, Spring Boot, Spring Security, JPA, MySQL, AWS EC2 + RDS |
 | **Fragments Microservice** | Versioned, Cognito-secured REST microservice storing 10+ file types; 80%+ test coverage | Node.js, Express, Docker, AWS ECS, ECR, S3, DynamoDB |
 | **[DevConnect](https://devconnect-lac.vercel.app/)** | Developer social platform: posts, follows, real-time chat, Google OAuth | Next.js, Node.js, MongoDB, Socket.io, Cypress |
 | **[StoreIt](https://storeit-byhatim.vercel.app/)** | Secure file sharing: chunked uploads, OTP login, auto-expiring share links | Next.js, TypeScript, Appwrite, Docker |
 | **[hatimmaterwala.com](https://hatimmaterwala.com)** | My portfolio, with a low-poly 3D gym you can walk around in | Next.js, TypeScript, Three.js, Tailwind |
-| **[Sleep Detector](https://github.com/HatimMaterwala/sleep_detector)** | Real-time eye state detection with alerts | Python, OpenCV |
 
 <details>
 <summary>More projects</summary>
@@ -67,6 +74,8 @@
 ---
 
 ### 🛠️ Tech stack
+
+**AI & LLMs:** ![Claude](https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=anthropic&logoColor=white) ![AWS Bedrock](https://img.shields.io/badge/AWS_Bedrock-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white) ![RAG](https://img.shields.io/badge/RAG-6B46C1?style=flat-square) ![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-111111?style=flat-square) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white) ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
 
 **Languages:** ![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
@@ -94,10 +103,11 @@ All with verify links on [hatimmaterwala.com/certifications](https://hatimmaterw
 ### 🔥 Right now
 
 - Finishing **#TimeToLockIn**, 100 LinkedIn posts in 100 days, plus a podcast with students who landed co-ops ([see it here](https://hatimmaterwala.com/lock-in))
-- Building the LLM Gateway on AWS
+- Building the LLM Gateway on AWS, then Transit Pulse AI on top of it
+- Taking AI coursework (AIP444) in my final semester, Winter 2027
 
 ---
 
 <p align="center">
-  <b>Hiring for Software, Cloud or DevOps roles?</b> The fastest way to reach me is <a href="mailto:hatimmater1234@gmail.com">hatimmater1234@gmail.com</a> or <a href="https://www.linkedin.com/in/hatim-materwala/">LinkedIn</a>.
+  <b>Hiring for AI, Software, Cloud or DevOps roles?</b> The fastest way to reach me is <a href="mailto:hatimmater1234@gmail.com">hatimmater1234@gmail.com</a> or <a href="https://www.linkedin.com/in/hatim-materwala/">LinkedIn</a>.
 </p>
